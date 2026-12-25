@@ -1,8 +1,14 @@
 #footer {
-    background: #121212;
-    height: 200px;
+    background: rgba(15, 19, 30, .75);
+    min-height: 100px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-top: 1px solid #363636;
+    border-top: 1px solid #293247;
+    padding: 1.5em;
+    color: #aab5ca;
+}
+
+#footer p {
+    margin: 0;
 }

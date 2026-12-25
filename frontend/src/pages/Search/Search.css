@@ -1,5 +1,5 @@
 #search {
-    width: 50%;
+    width: min(680px, calc(100% - 2rem));
     margin: 0 auto;
     padding-top: 2em;
 }
@@ -9,8 +9,8 @@
 }
 
 #search .btn {
-    display: block;
-    max-width: 80px;
+    display: inline-flex;
+    max-width: 100%;
     text-align: center;
-    margin: 0.5em 0 2em 0;
+    margin: 0.5em 0 2em;
 }

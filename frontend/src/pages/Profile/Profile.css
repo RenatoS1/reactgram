@@ -1,5 +1,5 @@
 #profile {
-    width: 50%;
+    width: min(900px, calc(100% - 2rem));
     margin: 0 auto;
 }
 
@@ -8,7 +8,7 @@
     align-items: center;
     flex-wrap: wrap;
     padding: 1em;
-    border-bottom: 1px solid #363636;
+    border-bottom: 1px solid #30394d;
 }
 
 .profile-header img {
@@ -35,6 +35,14 @@
 
 .photo img {
     width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: transform .25s ease, filter .25s ease;
+}
+
+.photo:hover img {
+    transform: translateY(-2px);
+    filter: saturate(1.12);
 }
 
 .actions {
@@ -54,4 +62,5 @@
 .edit-photo img {
     width: 100%;
     margin-bottom: 1em;
+    border-radius: 10px;
 }

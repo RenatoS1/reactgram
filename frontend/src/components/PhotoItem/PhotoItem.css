@@ -1,9 +1,18 @@
 .photo-item img {
     width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: filter .25s ease, transform .35s ease;
+}
+
+.photo-item:hover img {
+    filter: saturate(1.1);
+    transform: scale(1.01);
 }
 
 #home .photo-item h2 {
     margin-bottom: .2em;
+    overflow-wrap: anywhere;
 }
 
 .photo-author {
@@ -12,4 +21,9 @@
 
 .photo-author a {
     font-weight: bold;
+    color: #7fc1ff;
+}
+
+.photo-author a:hover {
+    color: #c1e3ff;
 }

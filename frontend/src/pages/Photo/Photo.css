@@ -1,12 +1,18 @@
 #photo {
-    width: 50%;
+    width: min(680px, calc(100% - 2rem));
     margin: 0 auto;
     text-align: center;
     margin-top: 2em;
+    padding: 1.25em;
+    border: 1px solid #293247;
+    border-radius: 16px;
+    background: rgba(28, 36, 53, .8);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, .2);
 }
 
 #photo img {
     width: 100%;
+    border-radius: 10px;
 }
 
 .message-container {
@@ -21,7 +27,7 @@
 .comments form {
     margin-bottom: 2em;
     padding-bottom: 1em;
-    border-bottom: 1px solid #363636;
+    border-bottom: 1px solid #30394d;
 }
 
 .author {
@@ -41,6 +47,5 @@
 .comment {
     margin-top: 1em;
     padding-bottom: 1em;
-    border-bottom: 1px solid #363636;
-    
+    border-bottom: 1px solid #30394d;
 }

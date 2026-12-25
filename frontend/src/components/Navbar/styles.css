@@ -2,14 +2,25 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #000;
-    border-bottom: 1px solid #363636;
-    padding: .1em 1em;
+    gap: 1em;
+    background: rgba(15, 19, 30, .92);
+    border-bottom: 1px solid #293247;
+    padding: .65em clamp(1rem, 4vw, 2.5rem);
+    backdrop-filter: blur(14px);
+}
+
+#nav > a {
+    font-size: 1.25em;
+    font-weight: 800;
+    letter-spacing: -.03em;
+    background: linear-gradient(100deg, #8bc7ff, #ac9aff);
+    color: transparent;
+    background-clip: text;
 }
 
 #search-form {
     position: relative;
-    width: 20%;
+    width: min(280px, 30%);
 }
 
 #search-form svg {
@@ -20,8 +31,8 @@
 
 #search-form input {
     padding-left: 2.5em;
-    border: none;
-    border-radius: 5px;
+    border: 1px solid #293247;
+    border-radius: 8px;
     width: 100%;
     margin: 0;
 }
@@ -38,9 +49,34 @@
 
 #nav-links span {
     cursor: pointer;
+    transition: color .2s ease;
+}
+
+#nav-links span:hover {
+    color: #8bc7ff;
 }
 
 
 #nav-links svg {
     font-size: 1.5em;
+}
+
+@media (max-width: 560px) {
+    #nav {
+        flex-wrap: wrap;
+    }
+
+    #search-form {
+        order: 3;
+        width: 100%;
+    }
+
+    #nav-links {
+        margin: 0;
+        padding: 0;
+    }
+
+    #nav-links li {
+        margin-right: .75em;
+    }
 }
